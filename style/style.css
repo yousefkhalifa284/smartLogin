@@ -1,0 +1,117 @@
+
+body{
+  background-color: #24353F;
+}
+
+
+h1{
+  color: RGB(23, 162, 184);
+  font-size: 40px;
+  font-weight: 500;
+  font-family: "Titillium Web", sans-serif;
+}
+
+.login-form{
+  background-color: #24353F;
+  box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+
+.form-control{
+  background-color: #24353F;
+  color: white ;
+}
+.form-control:focus{
+  background-color: #24353F;
+  color: white ;
+  box-shadow: none;
+}
+
+::placeholder{
+  color: #B6B6B6 !important;
+}
+
+.login-button{
+display: block;
+width: 100%;
+}
+
+.login-button:hover{
+  color: white;
+}
+
+.link-sign-up{
+  color: white;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Titillium Web", sans-serif;
+
+}
+.link-sign-up a{
+    color: white;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Titillium Web", sans-serif;
+  text-decoration: none;
+}
+
+.link-sign-up a:hover{
+  text-decoration: underline;
+}
+
+.alert-login{
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Titillium Web", sans-serif;
+  color: red;
+  display: none;
+}
+
+.smart-login{
+  color: white;
+  font-size: 20px;
+  font-weight: 400;
+  font-family: "Titillium Web", sans-serif;
+}
+
+.logout-btn{
+  color: RGBA(255, 255, 255, 0.75);
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.logout-btn:hover{
+  color:  RGBA(255, 255, 255, 0.75);
+  
+}
+
+.smart-login{
+  font-size: 21px;
+  font-weight: 500;
+  font-family: "Titillium Web", sans-serif;
+  text-decoration: none;
+}
+
+nav{
+  box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+
+.welocome{
+  width: 67%;
+    box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+    height: 149px;
+
+}
+
+.welocome h2{
+  color: RGB(23, 162, 184);
+  font-size: 48px;
+  font-weight: 500;
+  font-family: "Titillium Web", sans-serif;
+}
+
+.success{
+    font-weight: 400;
+  font-family: "Titillium Web", sans-serif;
+  color: green;
+  display: none;
+}
